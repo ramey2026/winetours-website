@@ -166,6 +166,10 @@ a { color: var(--accent); }
   font-size: clamp(1.15rem, 2.4vw, 1.6rem); color: var(--ink); margin: 0 auto 2.2rem;
 }
 .hero-actions { display: flex; align-items: center; justify-content: center; gap: 2rem; flex-wrap: wrap; }
+.hero-note {
+  margin: 1.4rem auto 0; max-width: 520px;
+  font-size: 0.95rem; color: var(--ink-soft);
+}
 .hero-scroll {
   position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
   color: var(--ink); opacity: 0.75; animation: bob 2.4s ease-in-out infinite;
@@ -301,6 +305,21 @@ a { color: var(--accent); }
 .form-status.success { color: oklch(0.45 0.1 150); }
 .form-status.error { color: #b3261e; }
 .form-fineprint { font-size: 0.85rem; color: var(--ink-soft); margin: 1rem 0 0; }
+.cta-note { margin-top: 1.1rem; font-size: 0.92rem; color: var(--ink-soft); max-width: 440px; }
+
+/* ---------- Cross-promo (My Ride) ---------- */
+.crosspromo { background: var(--cream); }
+.crosspromo-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 3rem; flex-wrap: wrap;
+}
+.crosspromo-copy { max-width: 660px; }
+.crosspromo-copy h2 { margin-bottom: 0.8rem; }
+.crosspromo-copy p { color: var(--ink-soft); margin: 0; }
+.crosspromo-btn { flex-shrink: 0; }
+@media (max-width: 720px) {
+  .crosspromo-inner { flex-direction: column; align-items: flex-start; gap: 1.8rem; }
+}
 
 /* ---------- Split sections ---------- */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5rem; align-items: center; }
