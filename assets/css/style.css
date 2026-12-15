@@ -253,20 +253,7 @@ a { color: var(--accent); }
 .bstep p { color: var(--ink-soft); font-size: 0.96rem; margin: 0 0 0.9rem; }
 .bstep .btn { margin-top: 0.2rem; }
 .booking-copy .img-reveal img { aspect-ratio: 16 / 9; }
-
-.myride-promo {
-  margin-top: 2.4rem; padding-top: 1.8rem;
-  border-top: 1px solid var(--line);
-}
-.myride-promo h3 { font-size: 1.15rem; margin-bottom: 0.6rem; }
-.myride-promo p { color: var(--ink-soft); font-size: 0.98rem; margin-bottom: 0.9rem; }
-.myride-link {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  font-weight: 600; font-size: 0.95rem; color: var(--merlot);
-  text-decoration: none; border-bottom: 1px solid transparent;
-  transition: border-color 0.25s ease, gap 0.25s ease;
-}
-.myride-link:hover { border-bottom-color: var(--merlot); gap: 0.65rem; }
+.booking-img { margin-top: 1rem; }
 
 .booking-form {
   background: var(--paper); border: 1px solid var(--line);
