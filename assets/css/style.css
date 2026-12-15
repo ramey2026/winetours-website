@@ -241,12 +241,17 @@ a { color: var(--accent); }
 
 /* ---------- Booking ---------- */
 .booking-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 4.5rem; align-items: start; }
-.booking-points { list-style: none; margin: 1.2rem 0 2.2rem; padding: 0; }
-.booking-points li { position: relative; padding-left: 1.6rem; margin-bottom: 0.7rem; font-weight: 500; }
-.booking-points li::before {
-  content: ""; position: absolute; left: 0; top: 0.62em;
-  width: 8px; height: 8px; border-radius: 50%; background: var(--merlot);
+.booking-steps { display: grid; gap: 1.8rem; margin: 1.6rem 0 2.4rem; }
+.bstep { display: flex; gap: 1rem; align-items: flex-start; }
+.bstep-num {
+  flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--merlot); color: var(--cream);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-weight: 700; font-size: 1.1rem;
 }
+.bstep h3 { font-size: 1.08rem; margin-bottom: 0.35rem; }
+.bstep p { color: var(--ink-soft); font-size: 0.96rem; margin: 0 0 0.9rem; }
+.bstep .btn { margin-top: 0.2rem; }
 .booking-copy .img-reveal img { aspect-ratio: 16 / 9; }
 
 .myride-promo {
@@ -305,7 +310,6 @@ a { color: var(--accent); }
 .form-status.success { color: oklch(0.45 0.1 150); }
 .form-status.error { color: #b3261e; }
 .form-fineprint { font-size: 0.85rem; color: var(--ink-soft); margin: 1rem 0 0; }
-.cta-note { margin-top: 1.1rem; font-size: 0.92rem; color: var(--ink-soft); max-width: 440px; }
 
 /* ---------- Cross-promo (My Ride) ---------- */
 .crosspromo { background: var(--cream); }
